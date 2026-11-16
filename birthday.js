@@ -966,11 +966,6 @@ window.addEventListener('pointermove', onBowPointerMove);
 window.addEventListener('pointerup', onBowPointerUp);
 window.addEventListener('pointercancel', onBowPointerUp);
 
-// Also enable tap/click on the heart target to auto fire
-if (target){
-  target.addEventListener('click', () => { if (!played) autoFire(); });
-  target.addEventListener('pointerdown', (e) => { e.preventDefault(); });
-}
 
 archery.addEventListener('keydown', (e) => {
   if (played) return;

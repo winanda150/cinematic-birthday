@@ -154,7 +154,7 @@ body {
   justify-content: center;
   transform: translateY(-50%);
   /* centre at 33% — wrap is NOT animated */
-  pointer-events: auto;
+  pointer-events: none;
 }
 
 .target {
@@ -163,9 +163,10 @@ body {
   aspect-ratio: 100/92;
   will-change: transform;
   transform-origin: 50% 60%;
-  cursor: pointer;
-  touch-action: manipulation;
-  -webkit-tap-highlight-color: transparent;
+  cursor: default;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .target__heart {
